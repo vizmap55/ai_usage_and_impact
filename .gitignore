@@ -1,0 +1,12 @@
+# macOS 시스템 파일
+.DS_Store
+
+# Python 임시 파일
+__pycache__/
+*.pyc
+
+# 가상환경
+.venv/
+
+# Jupyter 자동 저장 파일
+.ipynb_checkpoints/
